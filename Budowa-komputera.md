@@ -1,1 +1,5 @@
 ## Boot Up
+
+## Procesor
+
+## Pamięć
