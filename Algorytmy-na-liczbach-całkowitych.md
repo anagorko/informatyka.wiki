@@ -16,6 +16,8 @@
 
     * Algorytm Euklidesa - implementacja rekurencyjna i iteracyjna
 
+    * Zadanie: [największy wspólny dzielnik](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/nwd/)
+
     * Zadanie z gwiazdką: [skoczki](http://www.oi.edu.pl/old/php/show.php?ac=p171100&module=show&file=zadania/oi12/sko)
 
 4. Iteracyjne i rekurencyjne obliczanie wartości liczb Fibonacciego; 
