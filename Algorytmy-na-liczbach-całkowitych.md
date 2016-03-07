@@ -10,6 +10,12 @@
 
 2. Reprezentacja liczb w dowolnym systemie pozycyjnym, w tym w dwójkowym i szesnastkowym; wydawanie reszty metodą zachłanną
 
+    * [Dziesiętny na czwórkowy](https://zadania.oig.edu.pl/OIG/stored_files/download/11938465)
+
 3. Iteracyjna i rekurencyjna realizacja algorytmu Euklidesa; 
+
+    * Algorytm Euklidesa - implementacja rekurencyjna i iteracyjna
+
+    * Zadanie z gwiazdką: [skoczki](http://www.oi.edu.pl/old/php/show.php?ac=p171100&module=show&file=zadania/oi12/sko)
 
 4. Iteracyjne i rekurencyjne obliczanie wartości liczb Fibonacciego; 
