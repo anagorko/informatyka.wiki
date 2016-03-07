@@ -6,7 +6,7 @@
 
     * Algorytm i jego złożoność
 
-    * Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/), [Rozkład](https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155)
+    * Zadania: [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) [wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/), [Rozkład](https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155)
 
     * Dodatek: [RSA](https://pl.wikipedia.org/wiki/RSA_(kryptografia))
 
