@@ -21,3 +21,5 @@
     * Zadanie z gwiazdką: [skoczki](http://www.oi.edu.pl/old/php/show.php?ac=p171100&module=show&file=zadania/oi12/sko)
 
 4. Iteracyjne i rekurencyjne obliczanie wartości liczb Fibonacciego; 
+
+    * Zadanie: [even Fibonacci numbers](https://projecteuler.net/problem=2)
