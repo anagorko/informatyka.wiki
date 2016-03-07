@@ -23,3 +23,5 @@
 4. Iteracyjne i rekurencyjne obliczanie wartości liczb Fibonacciego; 
 
     * Zadanie: [even Fibonacci numbers](https://projecteuler.net/problem=2)
+
+Uwaga: rozwiązania zadań liczby pierwsze, rozkład, największy wspólny dzielnik, even Fibonacci numbers na ocenę. Termin: *20 marca*. Decyduje data umieszczenia rozwiązania w repozytorium.
