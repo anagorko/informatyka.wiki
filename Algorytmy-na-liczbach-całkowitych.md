@@ -1,3 +1,5 @@
+**Uwaga**: rozwiązania zadań liczby pierwsze, rozkład, największy wspólny dzielnik, even Fibonacci numbers na ocenę. Termin: *20 marca*. Decyduje data umieszczenia rozwiązania w repozytorium.
+
 1. Sprawdzanie, czy liczba jest liczbą pierwszą, doskonałą; rozkładanie liczby na czynniki pierwsze; 
 
     * Motywacja: [Encryption and HUGE numbers](https://youtu.be/M7kEpw1tn50)
@@ -24,4 +26,3 @@
 
     * Zadanie: [even Fibonacci numbers](https://projecteuler.net/problem=2)
 
-Uwaga: rozwiązania zadań liczby pierwsze, rozkład, największy wspólny dzielnik, even Fibonacci numbers na ocenę. Termin: *20 marca*. Decyduje data umieszczenia rozwiązania w repozytorium.
