@@ -11,3 +11,9 @@
     W repozytorium powinny znaleźć się pliki *.workspace, *.project, *.cpp
 
 * CMake
+
+## Konta
+
+* GitHub
+
+* MAIN2
