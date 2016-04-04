@@ -9,7 +9,7 @@ class Polynomial
 
   public:
     double getA(int n);
-    void setA(int n);
+    void setA(int n, double v);
 
     // oraz konstruktory
 };
