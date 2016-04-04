@@ -14,6 +14,12 @@ class Polynomial
     // oraz konstruktory
 };
 
+1. Wypisywanie wielomianu na standardowym wyjściu.
+
+```c++
+  void Polynomial::print();
+```
+
 1. Obliczanie stopnia wielomianu.
 
 ```c++
