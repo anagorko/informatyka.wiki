@@ -13,6 +13,7 @@ class Polynomial
 
     // oraz konstruktory
 };
+```
 
 1. Wypisywanie wielomianu na standardowym wyjściu.
 
