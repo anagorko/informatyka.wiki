@@ -21,37 +21,37 @@ class Polynomial
   void Polynomial::print();
 ```
 
-1. Obliczanie stopnia wielomianu.
+2. Obliczanie stopnia wielomianu.
 
 ```c++
   int Polynomial::deg();
 ```
 
-1. Obliczanie wartości wielomianu dla argumentu a (za pomocą schematu Hornera).
+3. Obliczanie wartości wielomianu dla argumentu a (za pomocą schematu Hornera).
 
 ```c++
   double Polynomial::value(double);
 ```
 
-1. Dodawanie, odejmowanie, mnożenie wielomianów.
+4. Dodawanie, odejmowanie, mnożenie wielomianów.
 
 ```c++
   Polynomial mult(Polynomial, Polynomial);
 ```
 
-1. Dzielenie wielomianu z resztą.
+5. Dzielenie wielomianu z resztą.
 
 ```c++
   void div(Polynomial, Polynomial, Polynomial &, Polynomial &);
 ```
 
-1. Znajdowanie wymiernych pierwiastków wielomianu o współczynnikach całkowitych.
+6. Znajdowanie wymiernych pierwiastków wielomianu o współczynnikach całkowitych.
 
 ```c++
   vector<double> Polynomial::rational_roots();
 ```
 
-1. Znajdowanie największego wspólnego dzielnika dwóch wielomianów, za pomocą algorytmu Euklidesa (*).
+7. Znajdowanie największego wspólnego dzielnika dwóch wielomianów, za pomocą algorytmu Euklidesa (*).
 
 ```c++
    Polynomial gcd(Polynomial, Polynomial);
