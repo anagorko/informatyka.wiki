@@ -1,6 +1,6 @@
 # <a name="z4"></a> Pełna implementacja wielomianów
 
-* operatory
+* [operatory](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
 * kopiowanie obiektów; konstruktor kopiujący i operator podstawienia
 * przekazywanie wartości przez referencje
 * modyfikator const
