@@ -1,6 +1,6 @@
 # Lista zadań
 
-* [[Projekt Wielomiany|Projekt-Wielomiany]]
-* [Implementacja metod klasy Point](https://github.com/anagorko/informatyka/blob/master/punkt/punkt3d.cpp)
-* [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
-* [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+* [[Projekt Wielomiany|Projekt-Wielomiany]] (waga 3). Za zrobienie wersji z gwiazdką można dostać szóstkę.
+* [Implementacja metod klasy Point](https://github.com/anagorko/informatyka/blob/master/punkt/punkt3d.cpp) (waga 1)
+* [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/) (waga 1)
+* [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/) (waga 1)
