@@ -1,4 +1,10 @@
-# Lista zadań
+### 24 maja 2016
+
+* Omówienie problemów związanych z projektem Simple Addressbook
+* Pisanie plików Makefile - podstawy
+* Zadanie "ciekawe napisy"
+
+## Lista zadań
 
 * [[Projekt Wielomiany|Projekt-Wielomiany]] (waga 3). Za zrobienie wersji z gwiazdką można dostać szóstkę.
 * [Implementacja metod klasy Point](https://github.com/anagorko/informatyka/blob/master/punkt/punkt3d.cpp) (waga 1)
