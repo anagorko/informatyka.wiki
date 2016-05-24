@@ -3,7 +3,7 @@
 * Omówienie problemów związanych z projektem Simple Addressbook
 * Pisanie plików Makefile - podstawy
 * Flagi, operacje na bitach
-* Wyjątki, konstrukcja try {} catch {}, instrukcja throw
+* [Wyjątki, konstrukcja try {} catch {}, instrukcja throw](https://pl.wikibooks.org/wiki/C%2B%2B/Obsługa_wyjątków)
 * Asercje
 * Zadanie "ciekawe napisy"
 
