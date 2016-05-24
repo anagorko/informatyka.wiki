@@ -5,7 +5,10 @@
 * Flagi, operacje na bitach
 * [Wyjątki, konstrukcja try {} catch {}, instrukcja throw](https://pl.wikibooks.org/wiki/C%2B%2B/Obsługa_wyjątków)
 * Asercje
-* Zadanie "ciekawe napisy"
+
+#### Do domu (termin: 30 maja, godz. 23:59)
+
+* Zadanie [ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Ciekawe-napisy)
 
 ## Lista zadań
 
