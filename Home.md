@@ -2,6 +2,9 @@
 
 * Omówienie problemów związanych z projektem Simple Addressbook
 * Pisanie plików Makefile - podstawy
+* Flagi, operacje na bitach
+* Wyjątki, konstrukcja try {} catch {}, instrukcja throw
+* Asercje
 * Zadanie "ciekawe napisy"
 
 ## Lista zadań
