@@ -1,3 +1,10 @@
+
+  Uzupełnij poniższy kod o definicje zadeklarowanych metod i operatorów zgodnie ze specyfikacją z [zadania z matury 2014](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf).
+
+[Dane do zadania](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/dane_PR.rar)
+
+## Kod do uzupełnienia
+
 ```c++
 #include<iostream>
 #include<fstream>
@@ -80,3 +87,11 @@ int main()
 }
 
 ```
+
+## Spodziewana odpowiedź
+
+> Duplikaty: BZYFFLOICLUNWLTH CEGKZ FHJLMU GC QULA SWIFT
+>
+> Liczba napisów pierwszych: 122
+>
+> Napisy rosnące: AEIOUY AHJS BCV BDL BEJNOSY BJQR CEGIKOT CEGKZ CEGKZ DIT FHJLMU FHJLMU JT MNS
