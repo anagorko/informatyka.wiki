@@ -3,7 +3,7 @@
 
 [Dane do zadania](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/dane_PR.rar)
 
-*Ważne* jest też zrozumienie całej zawartości funkcji `main()`.
+**Ważne jest** też zrozumienie całej zawartości funkcji `main()`.
 
 ## Kod do uzupełnienia
 
