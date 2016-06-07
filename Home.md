@@ -28,4 +28,4 @@
 
 # Zajęcia
 
-*
+* [Notatki z zajęć](https://github.com/anagorko/informatyka/wiki/Notatki)
