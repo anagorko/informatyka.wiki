@@ -1,3 +1,9 @@
+## 21 marca 2016
+
+### Gra w klasy, czyli paradygmat programowania obiektowego
+
+Materiały na slajdach (do uzyskania u prowadzącego) i w katalogu `punkt/`
+
 ## 7 marca 2016
 
 ### Rozkład na czynniki pierwsze i algorytm RSA
