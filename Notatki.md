@@ -114,3 +114,11 @@ Np.:
 ### Sterta
 
 ### Pamięć komputera, wskaźniki
+
+## Budowa komputera
+
+### Boot Up
+
+### Procesor
+
+### Pamięć
