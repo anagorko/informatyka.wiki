@@ -15,6 +15,7 @@
 * [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
 * [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
 * [Implementacja metod klasy Point](https://github.com/anagorko/informatyka/blob/master/punkt/punkt3d.cpp)
+**Uwaga**: rozwiązania zadań liczby pierwsze, rozkład, największy wspólny dzielnik, even Fibonacci numbers na ocenę. Termin: *20 marca*. Decyduje data umieszczenia rozwiązania w repozytorium.
 
 # Teoria
 
