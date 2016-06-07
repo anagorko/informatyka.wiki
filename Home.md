@@ -1,8 +1,8 @@
 # Projekty
 
-* [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-Wielomiany)
-* [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-Simple-Address-Book)
-* [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Ciekawe-napisy)
+* [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22)
+* [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-%22Simple-Address-Book%22)
+* [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Projekt-%22Ciekawe-napisy%22)
 
 # Zadania
 
