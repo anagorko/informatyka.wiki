@@ -20,6 +20,31 @@ Mechanizmy programowania obiektowego w C++ konieczne do tego, by specyfikować r
     * Referencje
     * Modyfikator `const`
 
+#### Zmienne obiektu 
+
+```c++
+
+class Test {
+  int x;
+
+public:
+  Test(int _x) : x(_x) {}
+
+  int getX() {
+    return x;
+  }
+};
+
+int main()
+{
+  Test a(1), b(2);
+
+  cout << a.getX() << endl;
+  cout << b.getX() << endl;
+}
+
+```
+
 ## 7 marca 2016
 
 ### Rozkład na czynniki pierwsze i algorytm RSA
@@ -82,3 +107,10 @@ Np.:
 
 ...1011		(ostatnie 4 cyfry liczby 123 w systemie binarnym)
 
+## Zmienne
+
+### Zmienne lokalne, stos
+
+### Sterta
+
+### Pamięć komputera, wskaźniki
