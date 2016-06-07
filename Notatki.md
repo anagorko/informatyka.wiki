@@ -1,3 +1,17 @@
+## 17 maja 2016
+
+### Project Address Book
+
+## 13 maja 2016
+
+### Wyszukiwanie binarne
+
+## 11 kwietnia 2016
+
+### Operatory
+
+### Konstruktor kopiujący, operator podstawienia
+
 ## 21 marca 2016
 
 ### Gra w klasy, czyli paradygmat programowania obiektowego
