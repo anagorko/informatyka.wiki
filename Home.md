@@ -20,7 +20,7 @@
 * [Skoczki](http://www.oi.edu.pl/old/php/show.php?ac=p171100&module=show&file=zadania/oi12/sko)
 * [Dziesiętny na czwórkowy](https://zadania.oig.edu.pl/OIG/stored_files/download/11938465)
 * [Liczby pierwsze](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/lic/) ([wysyłanie rozwiązania](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/submit/))
-* [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155) (patrz email)
+* [Rozkład] (https://zadania.oig.edu.pl/OIG/stored_files/pdfPreview/4366155)
 
 # Teoria
 
