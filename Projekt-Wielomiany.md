@@ -1,4 +1,10 @@
-## Pełna implementacja
+## Spis Treści
+
+* [Pierwsze podejście](#pierwsze)
+* [Drugie podejście](#drugie)
+* [Pełna implementacja](#pelna)
+
+## <a name="pelna"></a>Pełna implementacja
 
 ### Wersja podstawowa
 
@@ -66,7 +72,7 @@ Wynik działania
 >
 >  x^5 + 2x^4 + 3x + 1 = (x^3 + x^2 + x + 1) * (x^2 + x - 2) + 4x + 3
 
-## Drugie podejście
+## <a name="drugie"></a>Drugie podejście
 
 * [operatory](http://courses.cms.caltech.edu/cs11/material/cpp/donnie/cpp-ops.html)
 * kopiowanie obiektów; konstruktor kopiujący i operator podstawienia
@@ -107,7 +113,7 @@ int main()
 }
 ```
 
-## Pierwsze podejście
+## <a name="pierwsze"></a>Pierwsze podejście
 
 Zaimplementuj klasę reprezentującą wielomiany oraz następujące operacje na tej klasie.
 
