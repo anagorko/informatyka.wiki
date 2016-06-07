@@ -4,6 +4,22 @@
 
 Materiały na slajdach (do uzyskania u prowadzącego) i w katalogu `punkt/`
 
+Mechanizmy programowania obiektowego w C++ konieczne do tego, by specyfikować rozwiązania zadań maturalnych za pomocą interfejsów klas.
+
+* Klasy i obiekty
+    * Składowe obiektu
+    * Metody dostępowe i ustawiające
+    * Konstruktory
+    * Klasa `vector`
+* Operatory
+    * Składnia infiksowa, deklaracja wewnątrz i na zewnątrz klasy
+    * Operatory na strumieniach, klauzula `friend`
+    * Operator podstawienia
+* Kopiowanie obiektów
+    * Konstruktor kopiujący
+    * Referencje
+    * Modyfikator `const`
+
 ## 7 marca 2016
 
 ### Rozkład na czynniki pierwsze i algorytm RSA
