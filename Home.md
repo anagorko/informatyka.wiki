@@ -1,14 +1,14 @@
 # Projekty
 
-* [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22)
-* [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-%22Simple-Address-Book%22)
+1. [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22)
+1. [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-%22Simple-Address-Book%22)
 
 # Zadania maturalne
 
-* [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Projekt-%22Ciekawe-napisy%22)
-* [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf)
-* [PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
-* [Szyfr Cezara](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
+1. [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Projekt-%22Ciekawe-napisy%22)
+1. [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf)
+1. [PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
+1. [Szyfr Cezara](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
 
 # Zadania
 
