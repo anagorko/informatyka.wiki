@@ -1,4 +1,10 @@
-### 3 czerwca 2016
+## 7 czerwca 2016
+
+* Omówienie problemów z zadaniami
+* [PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
+* [Szyfr Cezara](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
+
+## 3 czerwca 2016
 
 * Analiza programu. Uzupełnienie: [allegro primitives](https://www.allegro.cc/manual/5/primitives.html)
 
