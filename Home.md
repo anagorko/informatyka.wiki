@@ -1,19 +1,19 @@
 # Projekty
 
-1. [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22)
-1. [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-%22Simple-Address-Book%22)
+1. [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22) *
+1. [Simple Address Book](https://github.com/anagorko/informatyka/wiki/Projekt-%22Simple-Address-Book%22) *
 
 # Zadania maturalne
 
-1. [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Projekt-%22Ciekawe-napisy%22)
-1. [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf)
-1. [PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) ([pliki z danymi](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/Dane_PR2.zip))
-1. [Szyfr Cezara](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) ([pliki z danymi](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/Dane_PR2.zip))
+1. [Ciekawe napisy](https://github.com/anagorko/informatyka/wiki/Projekt-%22Ciekawe-napisy%22) *
+1. [Iteracje - smok Heighwaya](http://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) *
+1. [PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) ([pliki z danymi](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/Dane_PR2.zip)) *
+1. [Szyfr Cezara](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) ([pliki z danymi](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/Dane_PR2.zip)) *
 
 # Zadania
 
-1. [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/)
-1. [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/)
+1. [Zagadka Nicolo Tartaglii](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/tar/) *
+1. [Akcelerator](http://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/akc/) *
 1. [Implementacja metod klasy Point](https://github.com/anagorko/informatyka/blob/master/punkt/punkt3d.cpp)
 1. [Even Fibonacci numbers](https://projecteuler.net/problem=2)
 1. [Największy wspólny dzielnik](http://main2.edu.pl/c/konkurs-wstepu-do-programowania/p/nwd/)
