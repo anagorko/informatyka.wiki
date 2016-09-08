@@ -2,6 +2,12 @@
 
 > kworami, markowi, maworki, rowkami, mokrawi, krowami, karmowi, workami, kramowi
 
+## Optymalizacja wydajności
+
+Napisz klasę reprezentującą napisy i zaimplementuj na niej `operator<` porównujący je po ich sygnaturach.
+
+Napisz program, który sortuje napisy po sygnaturach i grupuje je wg powtarzających się sygnatur.
+
 ## Pierwsza aproksymacja
 
 Napisz funkcję
