@@ -32,28 +32,28 @@ Połączone w jedno: `time head -n 1000 | ./kwa > kwa1000.txt`.
 
 ## Optymalizacja wydajności
 
-Napisz klasę reprezentującą napisy i zaimplementuj na niej `operator<` porównujący je po ich sygnaturach.
+Napisz klasę reprezentującą napisy i zaimplementuj na niej `operator<` porównujący je po ich alfabetyzacjach.
 
 ```
-class Anagram
+class Slowo
 {
 public:
-    Anagram(string);
+    Slowo(string);
     bool operator<(const Anagram&) const;
 }
 
 ```
 
-Napisz program, który sortuje napisy po sygnaturach i grupuje je wg powtarzających się sygnatur.
+Napisz program, który sortuje napisy po alfabetyzacjach i grupuje je wg powtarzających się alfabetyzacji.
 
 ## Pierwsza aproksymacja
 
 Napisz funkcję
 
 ```
-  string sygnatura(string)
+  string alfa(string)
 ```
 
 porządkującą litery napisu (według alfabetu).
 
-Następnie napisz program wczytujący z konsoli napisy i grupujący napisy o tych samych sygnaturach.
+Następnie napisz program wczytujący z konsoli napisy i grupujący napisy o tych samych alfabetyzacjach.
