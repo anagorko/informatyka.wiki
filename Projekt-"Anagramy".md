@@ -33,7 +33,7 @@ Połączone w jedno: `time head -n 1000 | ./kwa > kwa1000.txt`.
 Efektem działania powinna być wypełniona tabela podobna do poniższej.
 
 | # | Czas kwa | Czas log |
-| :---: | :-------: | 
+| :---: | :-------: | :-------: | 
 | 100 | ... | ... |
 | 200 | ... | ... |
 | 500 | ... | ... |
