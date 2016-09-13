@@ -30,6 +30,18 @@ Przydatne komendy:
 
 Połączone w jedno: `time head -n 1000 | ./kwa > kwa1000.txt`.
 
+Efektem działania powinna być wypełniona tabela podobna do poniższej.
+
+| # | Czas kwa | Czas log |
+| :---: | :-------: | 
+| 100 | ... | ... |
+| 200 | ... | ... |
+| 500 | ... | ... |
+| 1000 | ... | ... |
+| 2000 | ... | ... |
+| 5000 | ... | ... |
+| 10000 | ... | ... |
+
 ## Optymalizacja wydajności
 
 Napisz klasę reprezentującą napisy i zaimplementuj na niej `operator<` porównujący je po ich alfabetyzacjach.
@@ -39,8 +51,12 @@ class Slowo
 {
 public:
     Slowo(string);
-    bool operator<(const Anagram&) const;
+
+    bool operator<(const Slowo&) const;
+    bool operator==(const Slowo&) const;
 }
+
+ostream& operator<<(ostream&, const Slowo&);
 
 ```
 
