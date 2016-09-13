@@ -2,6 +2,22 @@
 
 > kworami, markowi, maworki, rowkami, mokrawi, krowami, karmowi, workami, kramowi
 
+## Treść zadania
+
+Napisz program, który grupuje anagramy w danym zbiorze słów.
+
+### Wejście
+
+Na wejściu program dostaje ciąg słów (każde słowo w osobnej linii).
+
+### Wyjście
+
+Na wyjściu program powinien wypisać grupy anagramów, po jednej grupie w każdej linii.
+
+## Wydajność
+
+Porównaj szybkość działania dwóch omawianych algorytmów (kwadratowego i liniowo-logarytmicznego).
+
 ## Optymalizacja wydajności
 
 Napisz klasę reprezentującą napisy i zaimplementuj na niej `operator<` porównujący je po ich sygnaturach.
