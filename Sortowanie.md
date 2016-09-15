@@ -13,3 +13,7 @@ Wszystkie programy odczytują dane ze standardowego wejścia.
 Program powinien definiować odpowiednią klasę z operatorami `<<`, `>>` i `<` oraz używać funkcji `sort()` z biblioteki `algorithm` do sortowania.
 
 5. Napisz program znajdujący duplikaty w ciągach danych zdefiniowanych w ćwiczeniach 1 - 4.
+
+## Metody sortowania
+
+1. Zaimplementuj algorytm `bubble sort` działający na danym wektorze liczb całkowitych.
