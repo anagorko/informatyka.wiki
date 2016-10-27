@@ -9,6 +9,8 @@
 
 ## Zadania - C++
 
+1. Liczby
+1. Bruker
 1. PESEL
 1. Trójkąt Pascala
 1. Szyfr
