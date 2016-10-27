@@ -1,3 +1,24 @@
+# I Trymestr 2016/17
+
+## Zadania - arkusz kalkulacyjny
+
+1. Korek
+1. Liczby
+1. Demografia
+1. Bruker
+
+## Zadania - C++
+
+1. PESEL
+1. Trójkąt Pascala
+1. Szyfr
+1. Para słów
+1. Liczby binarne
+1. Anagramy
+1. Sortowanie
+
+# III Trymestr 2015/16
+
 # Projekty
 
 1. [Wielomiany](https://github.com/anagorko/informatyka/wiki/Projekt-%22Wielomiany%22) *
