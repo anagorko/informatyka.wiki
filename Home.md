@@ -2,7 +2,7 @@
 
 ## Zadania - arkusz kalkulacyjny
 
-1. Korek (Informator, zad 19)c
+1. Korek (Informator, zad 19)
 1. Liczby
 1. Demografia (Matura maj 2015, zad 5)
 1. Bruker (Informator, zad 17)
