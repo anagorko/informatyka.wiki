@@ -4,7 +4,7 @@
 
 1. Korek
 1. Liczby
-1. Demografia
+1. Demografia (Matura maj 2015, zad 5)
 1. Bruker
 
 ## Zadania - C++
@@ -15,7 +15,7 @@
 1. Trójkąt Pascala
 1. Szyfr
 1. Para słów
-1. Liczby binarne
+1. Liczby binarne (Matura maj 2015, zad 4)
 1. Anagramy
 1. Sortowanie
 
