@@ -3,14 +3,14 @@
 ## Zadania - arkusz kalkulacyjny
 
 1. Korek (Informator, zad 19)
-1. Liczby
+1. Liczby inaczej (Matura maj 2011, zad 6)
 1. Demografia (Matura maj 2015, zad 5)
 1. Bruker (Informator, zad 17)
 1. Telefony
 
 ## Zadania - C++
 
-1. Liczby
+1. Liczby inaczej (Matura maj 2011, zad 6)
 1. Bruker (Informator, zad 17)
 1. PESEL
 1. Trójkąt Pascala
