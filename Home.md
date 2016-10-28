@@ -13,7 +13,7 @@
 1. Liczby inaczej (Matura maj 2011, zad 6)
 1. Bruker (Informator, zad 17)
 1. PESEL
-1. Trójkąt Pascala
+1. Trójkąt Pascala (Matura maj 2012, zad 5)
 1. Szyfr (Matura maj 2012, zad 4)
 1. Para słów (Matura maj 2009, zad 5)
 1. Liczby binarne (Matura maj 2015, zad 4)
