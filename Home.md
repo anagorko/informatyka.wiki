@@ -6,6 +6,7 @@
 1. Liczby
 1. Demografia (Matura maj 2015, zad 5)
 1. Bruker (Informator, zad 17)
+1. Telefony
 
 ## Zadania - C++
 
