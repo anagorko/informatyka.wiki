@@ -2,15 +2,15 @@
 
 ## Zadania - arkusz kalkulacyjny
 
-1. Korek
+1. Korek (Informator, zad 19)c
 1. Liczby
 1. Demografia (Matura maj 2015, zad 5)
-1. Bruker
+1. Bruker (Informator, zad 17)
 
 ## Zadania - C++
 
 1. Liczby
-1. Bruker
+1. Bruker (Informator, zad 17)
 1. PESEL
 1. Trójkąt Pascala
 1. Szyfr
