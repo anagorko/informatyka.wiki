@@ -15,7 +15,7 @@
 1. PESEL
 1. Trójkąt Pascala
 1. Szyfr
-1. Para słów
+1. Para słów (Matura maj 2009, zad 5)
 1. Liczby binarne (Matura maj 2015, zad 4)
 1. Anagramy
 1. Sortowanie
