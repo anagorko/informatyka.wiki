@@ -1,3 +1,9 @@
+# II Trymestr 2016/17
+
+## Zadania - arkusz kalkulacyjny 
+
+1. Biblioteka podręczników - [matura maj 2016, zad 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf)
+
 # I Trymestr 2016/17
 
 ## Zadania - arkusz kalkulacyjny
