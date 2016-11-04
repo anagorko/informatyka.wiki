@@ -19,7 +19,7 @@ Pierwsze zadanie: zadanie nr 4 (Liczba PI) z [matury 2016](https://www.cke.edu.p
 * `floor() KM`
 * `ceiling()`KM
 * `!` KM
-* `month()`, `day()`, `year()`KM
+* `month()`, `day()`, `year()` - fukcje zwracają wartość liczbową, przedstawiającą numer miesiaca/dnia/roku, w zależności od podanej wstępnie warotść liczbowej
 * `weekday()`KM
 * `text()` KM
 * `number()` KM
