@@ -19,3 +19,4 @@ Pierwsze zadanie: zadanie nr 4 (Liczba PI) z [matury 2016](https://www.cke.edu.p
 * `floor()`
 * `ceil()`
 * `!`
+* `month()`, `day()`, `year()`
