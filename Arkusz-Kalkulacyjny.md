@@ -22,4 +22,4 @@ Pierwsze zadanie: zadanie nr 4 (Liczba PI) z [matury 2016](https://www.cke.edu.p
 * `month()`, `day()`, `year()`KM
 * `weekday()`KM
 * `text()` KM
-* `number() KM
+* `number()` KM
