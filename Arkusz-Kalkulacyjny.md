@@ -4,20 +4,22 @@ Pierwsze zadanie: zadanie nr 4 (Liczba PI) z [matury 2016](https://www.cke.edu.p
 
 ##Lista funkcji:
 
-* `vlookup()`
-* tablica przestawna
-* `right()` , `left()`
-* `countif()`
-* `and()` , `or()`
-* `mod()`
-* `$` , `&` - operator konkatenacji (sklejenia)
-* `sum()`
-* `if`
-* `mid`
-* `value()`
-* `iferror()`
-* `floor()`
-* `ceil()`
-* `!`
-* `month()`, `day()`, `year()`
-* `weekday()`
+* `vlookup()`JŁ
+* tablica przestawna JŁ
+* `right()` , `left()` JŁ
+* `countif()` JŁ
+* `and()` , `or()` JŁ
+* `mod()` JŁ
+* `$` , `&` - operator konkatenacji (sklejenia) KB
+* `sum()`KB
+* `if()` KB
+* `mid()`KB
+* `value()`KB
+* `iferror()`KB
+* `floor() KM`
+* `ceiling()`KM
+* `!` KM
+* `month()`, `day()`, `year()`KM
+* `weekday()`KM
+* `text()` KM
+* `number() KM
