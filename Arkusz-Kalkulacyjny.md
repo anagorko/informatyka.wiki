@@ -5,7 +5,7 @@ Materiał przerobiony w gimnazjum powtórzyć można przerabiając materiały ze
 Dane do zadań można znaleźć w katalogu [matura/](https://github.com/anagorko/informatyka/tree/master/matura).
 
 * [Liczba PI](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) - maj 2016
-* Korek - informator maturalny, (https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf)[zad. 19]
+* Korek - informator maturalny, [zad. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf)
 * Liczby
 * Demografia - maj 2015, zad. 5
 * Bruker - informator maturalny, [zad. 17](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf)
