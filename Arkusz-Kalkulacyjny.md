@@ -1,5 +1,3 @@
-# Arkusze kalkulacyjne
-
 Materiał przerobiony w gimnazjum powtórzyć można przerabiając materiały ze strony [ucze-sie.pl](http://smurf.mimuw.edu.pl/uczesie/?q=arkusz).
 
 ## Lista zadań
