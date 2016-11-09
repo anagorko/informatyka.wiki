@@ -32,5 +32,15 @@ Dane do zadań można znaleźć w katalogu [matura/](https://github.com/anagorko
 * `ceiling()` - zaokrąglanie do góry, z precyzją (drugi argument) np. `=ceiling(2,3;2)` zwraca `4`
 * `<>` - symbol nierówność w EXCELu, (nie `!=`)
 * `month()`, `day()`, `year()` - fukcje zwracają wartość liczbową, przedstawiającą numer miesiaca/dnia/roku, w zależności od podanej wejściowej warotść liczbowej
-* `weekday()`KM
+* `weekday(number,[type])` - funkcja zwraca dzień w określony w drugim argumeńcie sposób:
+    * 1 or omitted - Numbers 1 (Sunday) through 7 (Saturday). Behaves like previous versions of Microsoft Excel.
+    * 2 - Numbers 1 (Monday) through 7 (Sunday).
+    * 3 - Numbers 0 (Monday) through 6 (Sunday).
+    * 11 - Numbers 1 (Monday) through 7 (Sunday).
+    * 12 - Numbers 1 (Tuesday) through 7 (Monday).
+    * 13 - Numbers 1 (Wednesday) through 7 (Tuesday).
+    * 14 - Numbers 1 (Thursday) through 7 (Wednesday).
+    * 15 - Numbers 1 (Friday) through 7 (Thursday).
+    * 16 - Numbers 1 (Saturday) through 7 (Friday).
+    * 17 - Numbers 1 (Sunday) through 7 (Saturday).
 * `text()`- rozbudowana funkcja, do konwersji różnych wartości w liczby, w tekst: https://support.office.com/en-us/article/TEXT-function-20d5ac4d-7b94-49fd-bb38-93d29371225c
