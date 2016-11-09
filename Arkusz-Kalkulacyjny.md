@@ -28,10 +28,9 @@ Dane do zadań można znaleźć w katalogu [matura/](https://github.com/anagorko
 * `mid()`KB
 * `value()`KB
 * `iferror()`KB
-* `floor() KM`
-* `ceiling()`KM
-* `!` KM
-* `month()`, `day()`, `year()` - fukcje zwracają wartość liczbową, przedstawiającą numer miesiaca/dnia/roku, w zależności od podanej wstępnie warotść liczbowej
+* `floor()` - zwraca wartość zaokrągloną do dołu, z precyzją (drugi argument) np. `=floor(2,3;3)` zwraca `0`
+* `ceiling()` - zaokrąglanie do góry, z precyzją (drugi argument) np. `=ceiling(2,3;2)` zwraca `4`
+* `<>` - symbol nierówność w EXCELu, (nie `!=`)
+* `month()`, `day()`, `year()` - fukcje zwracają wartość liczbową, przedstawiającą numer miesiaca/dnia/roku, w zależności od podanej wejściowej warotść liczbowej
 * `weekday()`KM
-* `text()` KM
-* `number()` KM
+* `text()`- rozbudowana funkcja, do konwersji różnych wartości w liczby, w tekst: https://support.office.com/en-us/article/TEXT-function-20d5ac4d-7b94-49fd-bb38-93d29371225c
