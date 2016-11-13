@@ -2,8 +2,8 @@
 | :-: | :----------: | :--------------------------------: | :-----: | :---: | :---: | :---: | :---: |
 | 4/15 | Liczby binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
 | 5/09 | Para słów | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | 23.09 | - | - | - | - |
-| | Szyfr | | 04.10 | - | - | - | - |
-| | Trójkąt Pascala | | 04.10 | - | - | - | - |
+| 4/12 | Szyfr | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | 04.10 | - | - | - | - |
+| 5/12 | Trójkąt Pascala | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | 04.10 | - | - | - | - |
 | 5/10 | PESEL | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | 07.10 | - | - | - | - |
 | 17/inf | Bruker | [z. 17](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 13.10 | - | - | - | - |
 | 18/inf | Telefony | [z. 18](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 14.10 | - | - | - | - |
@@ -21,3 +21,4 @@
 | 4/10 | Anagram | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | - | - | - | - | - |
 | 4/09 | Iteracje | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
 | 6/09 | Lekarze | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
+| 6/12 | Tablice | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | - | - | - | - | - |
