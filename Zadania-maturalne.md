@@ -16,17 +16,17 @@
 | 4/16 | Doświadczenie | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
 | 5/16 | Gra w życie | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
 | 6/16 | Muzeum narodowe | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
-| 6/16 | Szyfr Cezara | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | - | - | - | - | - |
+| 6/16 | Szyfr Cezara | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 2LO | - | - | - | - |
 | 4/16 | Liczba PI | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 2LO | - | - | - | - |
 | 4/10 | Anagram | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | - | - | - | - | - |
-| 4/09 | Iteracje | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
+| 4/09 | Iteracje | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | 2LO | - | - | - | - |
 | 6/09 | Lekarze | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
 | 6/12 | Tablice | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | - | - | - | - | - |
 | 4/15 | Słowa binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
 | 5/15 | Puchar świata | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
 | 6/15 | Zbiornik | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
 | 4/14 | Ferma | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf)  | - | - | - | - | - |
-| 5/14 | Ciekawe napisy | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | - | - | - | - |
+| 5/14 | Ciekawe napisy | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | 2LO | - | - | - |
 | 6/14 | Przedszkolaki | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | - | - | - | - |
 | 4/13 | Rezerwat przyrody - żubry | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
 | 5/13 | Wideo na życzenie | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
