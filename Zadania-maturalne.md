@@ -33,3 +33,11 @@
 | 4/11 | Trawniki | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | - | - | - | - | - |
 | 5/11 | Wystawy psów | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | - | - | - | - | - |
 | 6/11 | Liczby inaczej | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | - | - | - | - | - |
+| 4/08 | Wybory | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2008/inform_cz_2.pdf) | - | - | - | - | - |
+| 5/08 | Hasła jednorazowe | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2008/inform_cz_2.pdf) | - | - | - | - | - |
+| 6/08 | Wypadki | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2008/inform_cz_2.pdf) | - | - | - | - | - |
+| 5/06 | Figura | [z. 5](https://www.cke.edu.pl/images/stories/Matura2006/a2_inform.pdf) | - | - | - | - | - |
+| 6/06 | Słowa | [z. 6](https://www.cke.edu.pl/images/stories/Matura2006/a2_inform.pdf) | - | - | - | - | - |
+| 7/06 | Finanse | [z. 7](https://www.cke.edu.pl/images/stories/Matura2006/a2_inform.pdf) | - | - | - | - | - |
+
+Do wpisania: matura 2007, matura 2005
