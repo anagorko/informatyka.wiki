@@ -1,5 +1,5 @@
 | # | Zadanie | Treść | Lekcja | Janek | Kacper | Krzysiek | Szymon |
-| :-: | :----------: | :---------------: | :-----: | :---: | :---: | :---: | :---: |
+| :-: | :----------: | :--------------------------------: | :-----: | :---: | :---: | :---: | :---: |
 | 4/15 | Liczby binarne | [zad. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
 | | Para słów | | 23.09 | - | - | - | - |
 | | Szyfr | | 04.10 | - | - | - | - |
