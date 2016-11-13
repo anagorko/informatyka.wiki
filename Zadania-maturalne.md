@@ -1,7 +1,7 @@
 | # | Zadanie | Treść | Lekcja | Janek | Kacper | Krzysiek | Szymon |
 | :-: | :----------: | :--------------------------------: | :-----: | :---: | :---: | :---: | :---: |
 | 4/15 | Liczby binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
-| | Para słów | | 23.09 | - | - | - | - |
+| 5/09 | Para słów | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | 23.09 | - | - | - | - |
 | | Szyfr | | 04.10 | - | - | - | - |
 | | Trójkąt Pascala | | 04.10 | - | - | - | - |
 | 5/10 | PESEL | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | 07.10 | - | - | - | - |
@@ -19,3 +19,5 @@
 | 6/16 | Szyfr Cezara | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | - | - | - | - | - |
 | 4/16 | Liczba PI | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 2LO | - | - | - | - |
 | 4/10 | Anagram | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | - | - | - | - | - |
+| 4/09 | Iteracje | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
+| 6/09 | Lekarze | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
