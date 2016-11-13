@@ -1,15 +1,15 @@
 | # | Zadanie | Treść | Lekcja | Janek | Kacper | Krzysiek | Szymon |
 | :-: | :----------: | :--------------------------------: | :-----: | :---: | :---: | :---: | :---: |
-| 4/15 | Liczby binarne | [zad. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
+| 4/15 | Liczby binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
 | | Para słów | | 23.09 | - | - | - | - |
 | | Szyfr | | 04.10 | - | - | - | - |
 | | Trójkąt Pascala | | 04.10 | - | - | - | - |
 | | PESEL | | 07.10 | - | - | - | - |
 | | Bruker | | 13.10 | - | - | - | - |
 | | Telefony | | 14.10 | - | - | - | - |
-| 5/15 | Demografia | [zad. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 18.10 | - | - | - | - |
+| 5/15 | Demografia | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 18.10 | - | - | - | - |
 | | Liczby | | 20.10 | - | - | - | - |
-| 19/inf | Korek | [zad. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 27.10 | - | - | - | - |
+| 19/inf | Korek | [z. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 27.10 | - | - | - | - |
 | 5/16 | Biblioteka podręczników | [zad. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 03.11 | - | - | - | - |
 | | Szkoła | | 08.11 | - | - | - | - |
 | 6/15 | Formuła 1 | [zad. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | - | - | - | - | - |
