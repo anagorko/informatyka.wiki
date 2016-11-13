@@ -8,7 +8,7 @@
 | 17/inf | Bruker | [z. 17](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 13.10 | - | - | - | - |
 | 18/inf | Telefony | [z. 18](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 14.10 | - | - | - | - |
 | 5/15 | Demografia | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 18.10 | - | - | - | - |
-| | Liczby | | 20.10 | - | - | - | - |
+| 6/13 | Liczby | [z.6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | 20.10 | - | - | - | - |
 | 19/inf | Korek | [z. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 27.10 | - | - | - | - |
 | 5/16 | Biblioteka podręczników | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 03.11 | - | - | - | - |
 | 6/10 | Szkoła | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | 08.11 | - | - | - | - |
@@ -28,3 +28,5 @@
 | 4/14 | Ferma | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf)  | - | - | - | - | - |
 | 5/14 | Ciekawe napisy | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | - | - | - | - |
 | 6/14 | Przedszkolaki | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | - | - | - | - |
+| 4/13 | Rezerwat przyrody - żubry | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
+| 5/13 | Wideo na życzenie | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
