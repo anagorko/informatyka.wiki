@@ -22,3 +22,6 @@
 | 4/09 | Iteracje | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
 | 6/09 | Lekarze | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | - | - | - | - | - |
 | 6/12 | Tablice | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | - | - | - | - | - |
+| 4/15 | Słowa binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
+| 5/15 | Puchar świata | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
+| 6/15 | Zbiornik | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_do_2014/MIN-R2_1P-152.pdf) | - | - | - | - | - |
