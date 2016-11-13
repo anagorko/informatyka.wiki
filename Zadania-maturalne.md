@@ -1,6 +1,7 @@
 | # | Zadanie | Treść | Lekcja | Janek | Kacper | Krzysiek | Szymon |
 | :-: | :----------: | :--------------------------------: | :-----: | :---: | :---: | :---: | :---: |
 | 4/15 | Liczby binarne | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 16.09 | - | - | - | - |
+| 6/11 | Liczby inaczej | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | 22.09 | zal | - | zal | - |
 | 5/09 | Para słów | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2009/informatyka/PR_2.pdf) | 23.09 | - | - | - | - |
 | 4/12 | Szyfr | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | 04.10 | - | - | - | - |
 | 5/12 | Trójkąt Pascala | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2012/maj/infor/a2_pr.pdf) | 04.10 | - | - | - | - |
@@ -8,7 +9,7 @@
 | 17/inf | Bruker | [z. 17](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 13.10 | - | - | - | - |
 | 18/inf | Telefony | [z. 18](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 14.10 | - | - | - | - |
 | 5/15 | Demografia | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | 18.10 | - | - | - | - |
-| 6/11 | Liczby inaczej | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | 20.10 | zal | - | zal | - |
+| 6/13 | Liczby | [z.6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | 20.10 | - | - | - | - |
 | 19/inf | Korek | [z. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 27.10 | - | - | - | - |
 | 5/16 | Biblioteka podręczników | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 03.11 | - | - | - | - |
 | 6/10 | Szkoła | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | 08.11 | - | - | - | - |
@@ -30,7 +31,6 @@
 | 6/14 | Przedszkolaki | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2014/informatyka_PR_2_A1.pdf) | - | - | - | - | - |
 | 4/13 | Rezerwat przyrody - żubry | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
 | 5/13 | Wideo na życzenie | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
-| 6/13 | Liczby | [z.6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2013/informatyka_PR_2.pdf) | - | - | - | - | - |
 | 4/11 | Trawniki | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | - | - | - | - | - |
 | 5/11 | Wystawy psów | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2011/R/inf_pr_ii.pdf) | - | - | - | - | - |
 | 4/08 | Wybory | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2008/inform_cz_2.pdf) | - | - | - | - | - |
