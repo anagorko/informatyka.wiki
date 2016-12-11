@@ -13,7 +13,7 @@
 | 19/inf | Korek | [z. 19](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Informatory/2015/Informatyka.pdf) | 27.10 | ds | zal | zal | - |
 | 5/16 | Biblioteka podręczników | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_od_2015/MIN-R2_1P-162.pdf) | 03.11 | ds | - | - | - |
 | 6/10 | Szkoła | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2010/Informatyka/pr_ii.pdf) | 08.11 | ds | - | - | - |
-| 6/15 | Formuła 1 | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | - | - | - | - | - |
+| 6/15 | Formuła 1 | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2015/formula_od_2015/MIN-R2_1P-152.pdf) | - | ds | - | - | - |
 | 4/16 | Doświadczenie | [z. 4](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
 | 5/16 | Gra w życie | [z. 5](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
 | 6/16 | Muzeum narodowe | [z. 6](https://www.cke.edu.pl/images/_EGZAMIN_MATURALNY_OD_2015/Arkusze_egzaminacyjne/2016/formula_do_2014/MIN-R2_1P-162.pdf) | - | - | - | - | - |
