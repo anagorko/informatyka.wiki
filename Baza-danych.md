@@ -35,3 +35,35 @@ d)
 ```sql
   SELECT "Kraj", COUNT( "Kierowcy"."Kraj" ) AS "ile" FROM "Kierowcy", "Wyniki", "Wyscigi" WHERE "Wyniki"."Id_kierowcy" = "Kierowcy"."Id_kierowcy" AND "Wyscigi"."Rok" = '2012' AND "Wyniki"."Id_wyscigu" = "Wyscigi"."Id_wyscigu" GROUP BY "Kraj" ORDER BY "ile"; (KM)
 ```
+
+### Wypadki
+
+a)
+
+```sql
+  SELECT COUNT( DISTINCT "Numer" ) FROM "Wypadki"; (KM)
+```
+
+b)
+
+```sql
+
+```
+
+c)
+
+```sql
+  SELECT YEAR( "Data" ) AS "rok", SUM( CAST( "Odszkodowanie" AS FLOAT ) ) FROM "Wypadki" WHERE ( "rok" = '2006' OR "rok" = '2007' ) GROUP BY "rok"; (KM)
+```
+
+d)
+
+```sql
+  SELECT "Marka", COUNT( "Marka" ) AS "ile" FROM "Auta", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" GROUP BY "Marka" ORDER BY "ile"; (KM)
+```
+
+e)
+
+```sql
+  SELECT "Rodzaj_miasta", COUNT( "Rodzaj_miasta" ) FROM "Auta", "Osoby", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" AND "Osoby"."PESEL" = "Auta"."PESEL" GROUP BY "Rodzaj_miasta" ORDER BY "Rodzaj_miasta"; (KM)
+```
