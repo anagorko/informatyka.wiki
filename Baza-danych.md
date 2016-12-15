@@ -38,31 +38,31 @@ d)
 
 ### Wypadki
 
-a)
+a) Odpowiedź: `326`
 
 ```sql
   SELECT COUNT( DISTINCT "Numer" ) FROM "Wypadki"; (KM)
 ```
 
-b)
+b) Odpowiedź: `PKR9139      Tomasz  Misiak  10486`
 
 ```sql
   SELECT "Imie", "Nazwisko", "Numer", SUM( CAST( "Odszkodowanie" AS FLOAT ) ) AS "ile" FROM "Wypadki", "Osoby", "Auta" WHERE "Wypadki"."Numer" = "Auta"."Numer" AND "Osoby"."PESEL" = "Auta"."PESEL" GROUP BY "Nazwisko", "Imie", "PESEL", "Numer" ORDER BY "ile" DESC; (KM)
 ```
 
-c)
+c) Odpowiedź: `2006 194741` `2007 227446`
 
 ```sql
   SELECT YEAR( "Data" ) AS "rok", SUM( CAST( "Odszkodowanie" AS FLOAT ) ) FROM "Wypadki" WHERE ( "rok" = '2006' OR "rok" = '2007' ) GROUP BY "rok"; (KM)
 ```
 
-d)
+d) Odpowiedź: `fiat 145`
 
 ```sql
   SELECT "Marka", COUNT( "Marka" ) AS "ile" FROM "Auta", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" GROUP BY "Marka" ORDER BY "ile"; (KM)
 ```
 
-e)
+e) Odpowiedź: `A       138, `B       115`, `C       133`, `D       114`
 
 ```sql
   SELECT "Rodzaj_miasta", COUNT( "Rodzaj_miasta" ) FROM "Auta", "Osoby", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" AND "Osoby"."PESEL" = "Auta"."PESEL" GROUP BY "Rodzaj_miasta" ORDER BY "Rodzaj_miasta"; (KM)
