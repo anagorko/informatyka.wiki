@@ -47,7 +47,7 @@ a)
 b)
 
 ```sql
-
+  SELECT "Imie", "Nazwisko", "Numer", SUM( CAST( "Odszkodowanie" AS FLOAT ) ) AS "ile" FROM "Wypadki", "Osoby", "Auta" WHERE "Wypadki"."Numer" = "Auta"."Numer" AND "Osoby"."PESEL" = "Auta"."PESEL" GROUP BY "Nazwisko", "Imie", "PESEL", "Numer" ORDER BY "ile" DESC; (KM)
 ```
 
 c)
