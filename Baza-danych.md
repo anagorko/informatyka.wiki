@@ -62,7 +62,7 @@ d) Odpowiedź: `fiat 145`
   SELECT "Marka", COUNT( "Marka" ) AS "ile" FROM "Auta", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" GROUP BY "Marka" ORDER BY "ile"; (KM)
 ```
 
-e) Odpowiedź: `A       138, `B       115`, `C       133`, `D       114`
+e) Odpowiedź: `A       138`, `B       115`, `C       133`, `D       114`
 
 ```sql
   SELECT "Rodzaj_miasta", COUNT( "Rodzaj_miasta" ) FROM "Auta", "Osoby", "Wypadki" WHERE "Wypadki"."Numer" = "Auta"."Numer" AND "Osoby"."PESEL" = "Auta"."PESEL" GROUP BY "Rodzaj_miasta" ORDER BY "Rodzaj_miasta"; (KM)
