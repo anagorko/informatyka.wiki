@@ -4,8 +4,11 @@ Materiały wstępne: [uczę się](http://smurf.mimuw.edu.pl/uczesie/?q=bazy_1)
 
 ## Zadania domowe
 
-### Formuła 1
+### Wzór
 
 ```sql
   SELECT * FROM wypadki; (AN)
 ```
+
+### Formuła 1
+
