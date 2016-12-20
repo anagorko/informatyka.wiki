@@ -2,6 +2,8 @@ Materiały wstępne: [uczę się](http://smurf.mimuw.edu.pl/uczesie/?q=bazy_1)
 
 [Tryit Editor](http://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all)
 
+[Podstawowe komendy i instalacja MySQL](https://www.cyberciti.biz/faq/howto-install-mysql-on-ubuntu-linux-16-04)
+
 ## Zadania domowe
 
 ### Wzór
