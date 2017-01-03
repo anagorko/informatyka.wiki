@@ -59,32 +59,32 @@
 | 55 | | | | |
 | 56 | | | | |
 | 57 | | | | |
-| 58 | | | | |
-| 59 | | | | |
-| 60 | | | | |
-| 61 | | | | |
-| 62 | | | | |
-| 63 | | | | |
-| 64 | | | | |
-| 65 | | | | |
-| 66 | | | | |
-| 67 | | | | |
-| 68 | | | | |
-| 69 | | | | |
-| 70 | | | | |
-| 71 | | | | |
-| 72 | | | | |
-| 73 | | | | |
-| 74 | | | | |
-| 75 | | | | |
-| 76 | | | | |
-| 77 | | | | |
-| 78 | | | | |
-| 79 | | | | |
-| 80 | | | | |
-| 81 | | | | |
-| 82 | | | | |
-| 83 | | | | |
+| 58 | Systemy liczbowe | | | |
+| 59 | Ciekawe liczby | | | |
+| 60 | Dzielniki | | | |
+| 61 | Ciągi arytmetyczne | | | |
+| 62 | Liczby ósemkowe | | | |
+| 63 | Ciągi zerojedynkowe | | | |
+| 64 | Obrazki | | | |
+| 65 | Ułamki | | | |
+| 66 | Trójki liczb | | | |
+| 67 | Binarny fraktal Fibonacciego | | | |
+| 68 | Napisy — anagramy | | | |
+| 69 | Geny | | | |
+| 70 | Zasłona | | | |
+| 71 | Funkcja | | | |
+| 72 | Podobne napisy | | | |
+| 73 | Statystyki tekstu | | | |
+| 74 | Hasła | | | |
+| 75 | Szyfr afiniczny | | | |
+| 76 | Szyfr | | | |
+| 77 | Szyfr Vigenère’a | | | |
+| 78 | Podpis elektroniczny | | | |
+| 79 | Okręgi | | | |
+| 80 | Trójkąty | | | |
+| 81 | Czworokąty | | | |
+| 82 | Piraci | | | |
+| 83 | Wilki i zające | | | |
 | 84 | | | | |
 | 85 | | | | |
 | 86 | | | | |
