@@ -19,7 +19,7 @@
 | 15 | Zbiór Cantora | | | |
 | 16 | Odległość na planszy | | | |
 | 17 | System hamowania | | | |
-| | | | | |
+| 18 | Największy wspólny dzielnik | | | |
 | | | | | |
 | | | | | |
 | | | | | |
