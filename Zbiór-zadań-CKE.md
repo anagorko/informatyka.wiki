@@ -85,32 +85,32 @@
 | 81 | Czworokąty | | | |
 | 82 | Piraci | | | |
 | 83 | Wilki i zające | | | |
-| 84 | | | | |
-| 85 | | | | |
-| 86 | | | | |
-| 87 | | | | |
-| 88 | | | | |
-| 89 | | | | |
-| 90 | | | | |
-| 91 | | | | |
-| 92 | | | | |
-| 93 | | | | |
-| 94 | | | | |
-| 95 | | | | |
-| 96 | | | | |
-| 97 | | | | |
-| 98 | | | | |
-| 99 | | | | |
-| 100 | | | | |
-| 101 | | | | |
-| 102 | | | | |
-| 103 | | | | |
-| 104 | | | | |
-| 105 | | | | |
-| 106 | | | | |
-| 107 | | | | |
-| 108 | | | | |
-| 109 | | | | |
-| 110 | | | | |
-| 111 | | | | |
-| 112 | | | | |
+| 84 | LPG | | | |
+| 85 | Oscypki | | | |
+| 86 | Wybory | | | |
+| 87 | U-977 | | | |
+| 88 | Sprzedaż choinek | | | |
+| 89 | Punkty rekrutacyjne | | | |
+| 90 | Akademiki | | | |
+| 91 | Numery PESEL | | | |
+| 92 | Olimpiady | | | |
+| 93 | Podróże | | | |
+| 94 | Centyle | | | |
+| 95 | Giełda Papierów Wartościowych | | | |
+| 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
+| 97 | Stopa bezrobocia | | | |
+| 98 | Dziennik ocen | | | | | SQL |
+| 99 | Bezpieczeństwo w szkole | | | | | SQL |
+| 100 | E-learning | | | | | SQL |
+| 101 | Karta MaturaSport | | | | | SQL |
+| 102 | Portal społecznościowy | | | | | SQL |
+| 103 | Rentgenodiagnostyka | | | | | SQL |
+| 104 | Leki refundowane | | | | | SQL |
+| 105 | Rośliny ogrodowe | | | | | SQL |
+| 106 | Obserwacje ptaków | | | | | SQL |
+| 107 | Loty pasażerskie | | | | | SQL |
+| 108 | Stacje benzynowe | | | | | SQL |
+| 109 | Urządzenia budowlane | | | | | SQL |
+| 110 | Miejscowości w Polsce | | | | | SQL |
+| 111 | Malware | | | | | SQL |
+| 112 | Kod EAN | | | | | SQL |
