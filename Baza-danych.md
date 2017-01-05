@@ -1,8 +1,28 @@
 Materiały wstępne: [uczę się](http://smurf.mimuw.edu.pl/uczesie/?q=bazy_1)
 
-[Tryit Editor](http://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all)
-
 [Podstawowe komendy i instalacja MySQL](https://www.cyberciti.biz/faq/howto-install-mysql-on-ubuntu-linux-16-04)
+
+## SQL
+
+Logowanie do MySQL
+
+> mysql -ulogin -ppassword -h localhost
+
+Wybór bazy danych
+
+> USE biblioteka_podrecznikow;
+
+Tworzenie tabel i import danych
+
+> DROP TABLE IF EXISTS studenci;
+> CREATE TABLE studenci (
+>   pesel BIGINT,
+>   nazwisko VARCHAR(100),
+>   imie VARCHAR(100)
+> );
+>
+> LOAD DATA LOCAL INFILE 'studenci.txt' INTO TABLE studenci IGNORE 1 LINES;
+
 
 ## Zadania domowe
 
