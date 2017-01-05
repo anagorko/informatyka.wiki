@@ -43,7 +43,7 @@ Funkcje działające na wartościach.
 
 ### Kwerendy (instrukcja `SELECT`)
 
-Schemat ogólny: łączenie tabel (`JOIN`) -> filtrowanie (`WHERE`) -> grupowanie (`GROUP BY`) -> filtrowanie pogrupowanych (`HAVING`) -> sortowanie (`ORDER BY`).
+Schemat ogólny: łączenie tabel (`,` aka `JOIN`) -> filtrowanie (`WHERE`) -> grupowanie (`GROUP BY`) -> filtrowanie pogrupowanych (`HAVING`) -> sortowanie (`ORDER BY`).
 
 [Funkcje agregujące dane](http://dev.mysql.com/doc/refman/5.7/en/group-by-functions.html) (wewnątrz grup)
 
