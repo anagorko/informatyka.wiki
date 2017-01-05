@@ -74,6 +74,19 @@ Operator `LIKE`
 * `[zbiorznakow]` - dopasowanie znaków z danego zbioru
 * `[!zbiorznakow]` - dopasowanie znaków spoza danego zbioru
 
+`SELECT` z `SELECT`a
+
+```sql
+SELECT ... FROM ( ... ) ...;
+
+SELECT nowa_tabela.a FROM (SELECT COUNT(*) as a FROM tabela) nowa_tabela;
+```
+
+Różnica tabel (wyszukiwanie danych, których nie ma) - operator `NOT IN`
+
+```sql
+SELECT * FROM Table1 WHERE Table1.principal NOT IN (SELECT principal FROM table2)
+```
 
 ## Zadania domowe
 
