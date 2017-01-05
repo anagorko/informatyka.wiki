@@ -54,17 +54,17 @@ Schemat ogólny: łączenie tabel (`,` aka `JOIN`) -> filtrowanie (`WHERE`) -> g
 
 [Funkcje agregujące dane](http://dev.mysql.com/doc/refman/5.7/en/group-by-functions.html) (wewnątrz grup)
 
-* COUNT
-* AVG
-* MIN
-* MAX
-* SUM
+* `COUNT`
+* `AVG`
+* `MIN`
+* `MAX`
+* `SUM`
 
 Utworzone kolumny można nazwać używając instrukcji `AS`
 
 Konwersje typów
 
-* CAST(kolumna AS typ)
+* `CAST(kolumna AS typ)`
 
 Operator `LIKE`
 
