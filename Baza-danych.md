@@ -6,7 +6,7 @@ Materiały wstępne: [uczę się](http://smurf.mimuw.edu.pl/uczesie/?q=bazy_1)
 
 Logowanie do MySQL
 
-> mysql -ulogin -ppassword -h localhost
+> mysql -ulogin -ppassword -h localhost --local-infile
 
 Wybór bazy danych
 
