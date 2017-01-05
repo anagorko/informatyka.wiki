@@ -35,11 +35,18 @@ Potrzebne typy danych:
 * `DOUBLE` - liczby zmiennoprzecinkowe
 * `DATE`, `TIME`, `DATETIME` - '0000-00-00', '00:00:00', '0000-00-00 00:00:00'
 
-Funkcje działające na wartościach.
+### Funkcje działające na pojedynczych wartościach
 
-* [Funkcje działające na napisach](http://dev.mysql.com/doc/refman/5.7/en/string-functions.html)
-* [Funkcje działające na liczbach](http://dev.mysql.com/doc/refman/5.7/en/numeric-functions.html) - zwłaszcza `FLOOR`, `CEILING`, `DIV`, `MOD`
-* [Funkcje działające na datach](http://dev.mysql.com/doc/refman/5.7/en/date-and-time-functions.html)
+[Funkcje działające na napisach](http://dev.mysql.com/doc/refman/5.7/en/string-functions.html)
+
+[Funkcje działające na liczbach](http://dev.mysql.com/doc/refman/5.7/en/numeric-functions.html)
+
+* `FLOOR`
+* `CEILING`
+* `DIV`
+* `MOD`
+
+[Funkcje działające na datach](http://dev.mysql.com/doc/refman/5.7/en/date-and-time-functions.html)
 
 ### Kwerendy (instrukcja `SELECT`)
 
