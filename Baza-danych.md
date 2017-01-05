@@ -45,6 +45,7 @@ Potrzebne typy danych:
 * `CEILING`
 * `DIV`
 * `MOD`
+* `TRUNCATE`, `ROUND` - obcinanie, zaokrąglanie do zadanej liczby miejsc po przecinku
 
 [Funkcje działające na datach](http://dev.mysql.com/doc/refman/5.7/en/date-and-time-functions.html)
 
