@@ -27,6 +27,43 @@ CREATE TABLE studenci (
 LOAD DATA LOCAL INFILE 'studenci.txt' INTO TABLE studenci IGNORE 1 LINES;
 ```
 
+Potrzebne typy danych:
+
+* VARCHAR(maksymalny rozmiar) - napis
+* INT, BIGINT - liczby całkowite (INT w zakresie do 2147483647, BIGINT w zakresie do 9223372036854775807)
+* DECIMAL(5,2) - ułamki dziesiętne o ustalonej dokładności (w tym przypadku 5 cyfr, w tym 2 po przecinku, np 999.99)
+* DOUBLE - liczby zmiennoprzecinkowe
+* DATE, TIME, DATETIME - '0000-00-00', '00:00:00', '0000-00-00 00:00:00'
+
+Funkcje działające na wartościach.
+
+* [Funkcje działające na napisach](http://dev.mysql.com/doc/refman/5.7/en/string-functions.html)
+* [Funkcje działające na liczbach](http://dev.mysql.com/doc/refman/5.7/en/numeric-functions.html) - zwłaszcza FLOOR, CEILING, DIV, MOD
+* [Funkcje działające na datach](http://dev.mysql.com/doc/refman/5.7/en/date-and-time-functions.html)
+
+### Kwerendy (instrukcja SELECT)
+
+Schemat ogólny: łączenie tabel (JOIN) -> filtrowanie (WHERE) -> grupowanie (GROUP BY) -> filtrowanie pogrupowanych (HAVING) -> sortowanie (ORDER BY).
+
+[Funkcje agregujące dane](http://dev.mysql.com/doc/refman/5.7/en/group-by-functions.html) (wewnątrz grup)
+
+* COUNT
+* AVG
+* MIN
+* MAX
+* SUM
+
+Konwersje typów
+
+* CAST(kolumna AS typ)
+
+Operator `LIKE`
+
+* `%` - dopasowanie dowolnego ciągu znaków
+* `_` - dopasowanie pojedynczego znaku
+* `[zbiorznakow]` - dopasowanie znaków z danego zbioru
+* `[!zbiorznakow]` - dopasowanie znaków spoza danego zbioru
+
 
 ## Zadania domowe
 
