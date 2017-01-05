@@ -10,18 +10,22 @@ Logowanie do MySQL
 
 Wybór bazy danych
 
-> USE biblioteka_podrecznikow;
+```sql
+USE biblioteka_podrecznikow;
+```
 
 Tworzenie tabel i import danych
 
-> DROP TABLE IF EXISTS studenci;
-> CREATE TABLE studenci (
->   pesel BIGINT,
->   nazwisko VARCHAR(100),
->   imie VARCHAR(100)
-> );
->
-> LOAD DATA LOCAL INFILE 'studenci.txt' INTO TABLE studenci IGNORE 1 LINES;
+```sql
+DROP TABLE IF EXISTS studenci;
+CREATE TABLE studenci (
+  pesel BIGINT,
+  nazwisko VARCHAR(100),
+  imie VARCHAR(100)
+);
+
+LOAD DATA LOCAL INFILE 'studenci.txt' INTO TABLE studenci IGNORE 1 LINES;
+```
 
 
 ## Zadania domowe
