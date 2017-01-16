@@ -59,7 +59,7 @@
 | 55 | | | | |
 | 56 | | | | |
 | 57 | | | | |
-| 58 | Systemy liczbowe | | | |
+| 58 | Systemy liczbowe |ok| | |
 | 59 | Ciekawe liczby | | | |
 | 60 | Dzielniki | | | |
 | 61 | Ciągi arytmetyczne | | | |
@@ -100,12 +100,12 @@
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
 | 98 | Dziennik ocen |ds| | | | SQL |
-| 99 | Bezpieczeństwo w szkole | | | | | SQL |
-| 100 | E-learning | | | | | SQL |
-| 101 | Karta MaturaSport | | | | | SQL |
-| 102 | Portal społecznościowy | | | | | SQL |
-| 103 | Rentgenodiagnostyka | | | | | SQL |
-| 104 | Leki refundowane | | | | | SQL |
+| 99 | Bezpieczeństwo w szkole |ds| | | | SQL |
+| 100 | E-learning |ds| | | | SQL |
+| 101 | Karta MaturaSport |ds| | | | SQL |
+| 102 | Portal społecznościowy |ds| | | | SQL |
+| 103 | Rentgenodiagnostyka |ds| | | | SQL |
+| 104 | Leki refundowane |ds| | | | SQL |
 | 105 | Rośliny ogrodowe | | | | | SQL |
 | 106 | Obserwacje ptaków | | | | | SQL |
 | 107 | Loty pasażerskie | | | | | SQL |
