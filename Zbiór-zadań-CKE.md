@@ -61,7 +61,7 @@
 | 57 | | | | |
 | 58 | Systemy liczbowe |ok| | |
 | 59 | Ciekawe liczby |ds| | |
-| 60 | Dzielniki | | | |
+| 60 | Dzielniki |ds| | |
 | 61 | Ciągi arytmetyczne | | | |
 | 62 | Liczby ósemkowe | | | |
 | 63 | Ciągi zerojedynkowe | | | |
