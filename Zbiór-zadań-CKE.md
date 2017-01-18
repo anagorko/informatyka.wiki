@@ -63,8 +63,8 @@
 | 59 | Ciekawe liczby |ds| | |
 | 60 | Dzielniki |ds| | |
 | 61 | Ciągi arytmetyczne |ds| | |
-| 62 | Liczby ósemkowe | | | |
-| 63 | Ciągi zerojedynkowe | | | |
+| 62 | Liczby ósemkowe |ds| | |
+| 63 | Ciągi zerojedynkowe |ds| | |
 | 64 | Obrazki | | | |
 | 65 | Ułamki | | | |
 | 66 | Trójki liczb | | | |
