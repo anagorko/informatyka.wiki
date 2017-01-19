@@ -60,7 +60,7 @@
 | 56 | | | | |
 | 57 | | | | |
 | 58 | Systemy liczbowe |ok| | |
-| 59 | Ciekawe liczby |ds| | |
+| 59 | Ciekawe liczby |ds|ds | |
 | 60 | Dzielniki |ds| | |
 | 61 | Ciągi arytmetyczne |ds| | |
 | 62 | Liczby ósemkowe |ds| | |
@@ -99,7 +99,7 @@
 | 95 | Giełda Papierów Wartościowych | | | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
-| 98 | Dziennik ocen |ds| | | | SQL |
+| 98 | Dziennik ocen |ds|ds | | | SQL |
 | 99 | Bezpieczeństwo w szkole |ds| | | | SQL |
 | 100 | E-learning |ds| | | | SQL |
 | 101 | Karta MaturaSport |ds| | | | SQL |
