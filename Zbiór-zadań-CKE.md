@@ -66,7 +66,7 @@
 | 62 | Liczby ósemkowe |ds| | |
 | 63 | Ciągi zerojedynkowe |ds| | |
 | 64 | Obrazki |ds| | |
-| 65 | Ułamki | | | |
+| 65 | Ułamki |ds| | |
 | 66 | Trójki liczb | | | |
 | 67 | Binarny fraktal Fibonacciego | | | |
 | 68 | Napisy — anagramy | | | |
