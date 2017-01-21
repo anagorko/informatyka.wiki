@@ -67,7 +67,7 @@
 | 63 | Ciągi zerojedynkowe |ds| | |
 | 64 | Obrazki |ds| | |
 | 65 | Ułamki |ds| | |
-| 66 | Trójki liczb | | | |
+| 66 | Trójki liczb |ds| | |
 | 67 | Binarny fraktal Fibonacciego | | | |
 | 68 | Napisy — anagramy | | | |
 | 69 | Geny | | | |
