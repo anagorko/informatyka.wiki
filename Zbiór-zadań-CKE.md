@@ -69,7 +69,7 @@
 | 65 | Ułamki |ds| | |
 | 66 | Trójki liczb |ds| | |
 | 67 | Binarny fraktal Fibonacciego |ds| | |
-| 68 | Napisy — anagramy | | | |
+| 68 | Napisy — anagramy |ds| | |
 | 69 | Geny | | | |
 | 70 | Zasłona | | | |
 | 71 | Funkcja | | | |
