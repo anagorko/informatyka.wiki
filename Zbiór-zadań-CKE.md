@@ -64,7 +64,7 @@
 | 60 | Dzielniki |ds|ds| |
 | 61 | Ciągi arytmetyczne |ds|ds| |
 | 62 | Liczby ósemkowe |ds|ds| |
-| 63 | Ciągi zerojedynkowe |ds| | |
+| 63 | Ciągi zerojedynkowe |ds|ds| |
 | 64 | Obrazki |ds| | |
 | 65 | Ułamki |ds| | |
 | 66 | Trójki liczb |ds| | |
