@@ -73,8 +73,8 @@
 | 69 | Geny |ds| | |
 | 70 | Zasłona |ds| | |
 | 71 | Funkcja | | | |
-| 72 | Podobne napisy | | | |
-| 73 | Statystyki tekstu | | | |
+| 72 | Podobne napisy |ds| | |
+| 73 | Statystyki tekstu |ds| | |
 | 74 | Hasła | | | |
 | 75 | Szyfr afiniczny | | | |
 | 76 | Szyfr | | | |
