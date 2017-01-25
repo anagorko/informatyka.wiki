@@ -60,12 +60,12 @@
 | 56 | | | | |
 | 57 | | | | |
 | 58 | Systemy liczbowe |ok| | |
-| 59 | Ciekawe liczby |ds|ds | |
+| 59 | Ciekawe liczby |ds|ds| |
 | 60 | Dzielniki |ds|ds| |
 | 61 | Ciągi arytmetyczne |ds|ds| |
 | 62 | Liczby ósemkowe |ds|ds| |
 | 63 | Ciągi zerojedynkowe |ds|ds| |
-| 64 | Obrazki |ds| | |
+| 64 | Obrazki |ds|ds| |
 | 65 | Ułamki |ds| | |
 | 66 | Trójki liczb |ds| | |
 | 67 | Binarny fraktal Fibonacciego |ds| | |
