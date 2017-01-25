@@ -76,7 +76,7 @@
 | 72 | Podobne napisy |ds| | |
 | 73 | Statystyki tekstu |ds| | |
 | 74 | Hasła |ds| | |
-| 75 | Szyfr afiniczny | | | |
+| 75 | Szyfr afiniczny |ds| | |
 | 76 | Szyfr | | | |
 | 77 | Szyfr Vigenère’a | | | |
 | 78 | Podpis elektroniczny | | | |
