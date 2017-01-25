@@ -75,7 +75,7 @@
 | 71 | Funkcja | | | |
 | 72 | Podobne napisy |ds| | |
 | 73 | Statystyki tekstu |ds| | |
-| 74 | Hasła | | | |
+| 74 | Hasła |ds| | |
 | 75 | Szyfr afiniczny | | | |
 | 76 | Szyfr | | | |
 | 77 | Szyfr Vigenère’a | | | |
