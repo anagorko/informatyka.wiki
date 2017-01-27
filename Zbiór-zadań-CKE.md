@@ -99,8 +99,8 @@
 | 95 | Giełda Papierów Wartościowych | | | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
-| 98 | Dziennik ocen |ds|ds | | | SQL |
-| 99 | Bezpieczeństwo w szkole |ds| | | | SQL |
+| 98 | Dziennik ocen |ds|ds| | | SQL |
+| 99 | Bezpieczeństwo w szkole |ds|ds| | | SQL |
 | 100 | E-learning |ds| | | | SQL |
 | 101 | Karta MaturaSport |ds| | | | SQL |
 | 102 | Portal społecznościowy |ds| | | | SQL |
