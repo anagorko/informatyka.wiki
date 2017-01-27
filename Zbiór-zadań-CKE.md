@@ -101,7 +101,7 @@
 | 97 | Stopa bezrobocia | | | |
 | 98 | Dziennik ocen |ds|ds| | | SQL |
 | 99 | Bezpieczeństwo w szkole |ds|ds| | | SQL |
-| 100 | E-learning |ds| | | | SQL |
+| 100 | E-learning |ds|ds| | | SQL |
 | 101 | Karta MaturaSport |ds| | | | SQL |
 | 102 | Portal społecznościowy |ds| | | | SQL |
 | 103 | Rentgenodiagnostyka |ds| | | | SQL |
