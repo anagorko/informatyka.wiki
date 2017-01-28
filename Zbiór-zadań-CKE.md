@@ -79,7 +79,7 @@
 | 75 | Szyfr afiniczny |ds| | |
 | 76 | Szyfr |ds| | |
 | 77 | Szyfr Vigenère’a |ds| | |
-| 78 | Podpis elektroniczny | | | |
+| 78 | Podpis elektroniczny |ds| | |
 | 79 | Okręgi | | | |
 | 80 | Trójkąty | | | |
 | 81 | Czworokąty | | | |
