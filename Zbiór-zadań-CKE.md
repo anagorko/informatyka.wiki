@@ -80,7 +80,7 @@
 | 76 | Szyfr |ds| | |
 | 77 | Szyfr Vigenère’a |ds| | |
 | 78 | Podpis elektroniczny |ds| | |
-| 79 | Okręgi | | | |
+| 79 | Okręgi |ds| | |
 | 80 | Trójkąty | | | |
 | 81 | Czworokąty | | | |
 | 82 | Piraci | | | |
