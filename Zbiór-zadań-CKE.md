@@ -81,7 +81,7 @@
 | 77 | Szyfr Vigenère’a |ds| | |
 | 78 | Podpis elektroniczny |ds| | |
 | 79 | Okręgi |ds| | |
-| 80 | Trójkąty | | | |
+| 80 | Trójkąty |ds| | |
 | 81 | Czworokąty | | | |
 | 82 | Piraci | | | |
 | 83 | Wilki i zające | | | |
