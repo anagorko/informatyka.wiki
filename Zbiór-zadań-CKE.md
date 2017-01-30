@@ -106,7 +106,7 @@
 | 102 | Portal społecznościowy |ds| | | | SQL |
 | 103 | Rentgenodiagnostyka |ds| | | | SQL |
 | 104 | Leki refundowane |ds| | | | SQL |
-| 105 | Rośliny ogrodowe | | | | | SQL |
+| 105 | Rośliny ogrodowe |ds| | | | SQL |
 | 106 | Obserwacje ptaków | | | | | SQL |
 | 107 | Loty pasażerskie | | | | | SQL |
 | 108 | Stacje benzynowe | | | | | SQL |
