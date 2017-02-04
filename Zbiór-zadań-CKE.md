@@ -84,7 +84,7 @@
 | 80 | Trójkąty |ds| | |
 | 81 | Czworokąty |ds| | |
 | 82 | Piraci |zr| | |
-| 83 | Wilki i zające | | | |
+| 83 | Wilki i zające |zr| | |
 | 84 | LPG | | | |
 | 85 | Oscypki | | | |
 | 86 | Wybory | | | |
