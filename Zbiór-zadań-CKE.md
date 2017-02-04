@@ -108,7 +108,7 @@
 | 104 | Leki refundowane |ds| | | | SQL |
 | 105 | Rośliny ogrodowe |ds| | | | SQL |
 | 106 | Obserwacje ptaków |ds| | | | SQL |
-| 107 | Loty pasażerskie | | | | | SQL |
+| 107 | Loty pasażerskie |ds| | | | SQL |
 | 108 | Stacje benzynowe | | | | | SQL |
 | 109 | Urządzenia budowlane | | | | | SQL |
 | 110 | Miejscowości w Polsce | | | | | SQL |
