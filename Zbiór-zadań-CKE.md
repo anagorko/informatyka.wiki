@@ -83,7 +83,7 @@
 | 79 | Okręgi |ds| | |
 | 80 | Trójkąty |ds| | |
 | 81 | Czworokąty |ds| | |
-| 82 | Piraci | | | |
+| 82 | Piraci |zr| | |
 | 83 | Wilki i zające | | | |
 | 84 | LPG | | | |
 | 85 | Oscypki | | | |
