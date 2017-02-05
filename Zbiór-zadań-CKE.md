@@ -105,7 +105,7 @@
 | 101 | Karta MaturaSport |ds|ds| | | SQL |
 | 102 | Portal społecznościowy |ds|ds| | | SQL |
 | 103 | Rentgenodiagnostyka |ds|ds| | | SQL |
-| 104 | Leki refundowane |ds| | | | SQL |
+| 104 | Leki refundowane |ds|ds| | | SQL |
 | 105 | Rośliny ogrodowe |ds| | | | SQL |
 | 106 | Obserwacje ptaków |ds| | | | SQL |
 | 107 | Loty pasażerskie |ds| | | | SQL |
