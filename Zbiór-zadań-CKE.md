@@ -102,8 +102,8 @@
 | 98 | Dziennik ocen |ds|ds| | | SQL |
 | 99 | Bezpieczeństwo w szkole |ds|ds| | | SQL |
 | 100 | E-learning |ds|ds| | | SQL |
-| 101 | Karta MaturaSport |ds| | | | SQL |
-| 102 | Portal społecznościowy |ds| | | | SQL |
+| 101 | Karta MaturaSport |ds|ds| | | SQL |
+| 102 | Portal społecznościowy |ds|ds| | | SQL |
 | 103 | Rentgenodiagnostyka |ds| | | | SQL |
 | 104 | Leki refundowane |ds| | | | SQL |
 | 105 | Rośliny ogrodowe |ds| | | | SQL |
