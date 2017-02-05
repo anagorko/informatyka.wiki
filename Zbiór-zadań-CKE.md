@@ -2,8 +2,8 @@
 
 | # | Nazwa | Janek | Kacper | Krzysiek | Szymon | Typ |
 | :-: | :----------: | :----------: |  :---: | :---: | :---: | :---: | :---: |
-| 1 | Ciągi rekurencyjne | | | | |
-| 2 | Ułamki dwójkowe | | | |
+| 1 | Ciągi rekurencyjne |zr| | | |
+| 2 | Ułamki dwójkowe |zr| | |
 | 3 | Ciekawe mnożenia | | | |
 | 4 | Silniowy system pozycyjny | | | |
 | 5 | Sortowanie przez wstawianie na dwa sposoby | | | |
