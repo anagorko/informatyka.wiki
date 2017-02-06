@@ -86,7 +86,7 @@
 | 82 | Piraci |zr| | |
 | 83 | Wilki i zające |zr| | |
 | 84 | LPG |zr| | |
-| 85 | Oscypki | | | |
+| 85 | Oscypki |zr| | |
 | 86 | Wybory | | | |
 | 87 | U-977 | | | |
 | 88 | Sprzedaż choinek | | | |
