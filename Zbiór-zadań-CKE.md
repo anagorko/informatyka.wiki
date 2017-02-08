@@ -68,8 +68,8 @@
 | 64 | Obrazki |ds|ds| |
 | 65 | Ułamki |ds|ds| |
 | 66 | Trójki liczb |ds|ds| |
-| 67 | Binarny fraktal Fibonacciego |ds| | |
-| 68 | Napisy — anagramy |ds| | |
+| 67 | Binarny fraktal Fibonacciego |ds|ds| |
+| 68 | Napisy — anagramy |ds|ds| |
 | 69 | Geny |ds| | |
 | 70 | Zasłona |ds| | |
 | 71 | Funkcja | | | |
