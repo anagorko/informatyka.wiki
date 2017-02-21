@@ -19,7 +19,7 @@ Dane do zadań można znaleźć w katalogu [matura/](https://github.com/anagorko
 * `vlookup()`JŁ
 * tablica przestawna JŁ
 * `right()` , `left()` JŁ
-* `countif()` JŁ
+* `countif()` lub `countifs()` zlicza ilosc elementow pod okreslonymi warunkami. druga funkcja pozwala podawac kilka warunków.
 * `and()` , `or()` JŁ
 * `mod()` JŁ
 * `$` , `&` - operator konkatenacji (sklejenia) KB
