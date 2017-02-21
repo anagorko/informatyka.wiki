@@ -20,8 +20,8 @@ Dane do zadań można znaleźć w katalogu [matura/](https://github.com/anagorko
 * tablica przestawna JŁ
 * `right()` , `left()` JŁ
 * `countif()` lub `countifs()` zlicza ilosc elementow pod okreslonymi warunkami. druga funkcja pozwala podawac kilka warunków.
-* `and()` , `or()` JŁ
-* `mod()` JŁ
+* `and()` , `or()` funkcja koniunkcji oraz alternatywy
+* `mod()` funkcja modulo przyjmuje jako argumenty liczbę a i b, zwraca a mod b. 
 * `$` , `&` - operator konkatenacji (sklejenia) KB
 * `sum()`KB
 * `if()` KB
