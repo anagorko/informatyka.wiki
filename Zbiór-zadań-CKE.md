@@ -91,7 +91,7 @@
 | 87 | U-977 | | | |
 | 88 | Sprzedaż choinek |zr| | |
 | 89 | Punkty rekrutacyjne |zr| | |
-| 90 | Akademiki | | | |
+| 90 | Akademiki |zr| | |
 | 91 | Numery PESEL | | | |
 | 92 | Olimpiady | | | |
 | 93 | Podróże | | | |
