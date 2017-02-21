@@ -90,7 +90,7 @@
 | 86 | Wybory | | | |
 | 87 | U-977 | | | |
 | 88 | Sprzedaż choinek |zr| | |
-| 89 | Punkty rekrutacyjne | | | |
+| 89 | Punkty rekrutacyjne |zr| | |
 | 90 | Akademiki | | | |
 | 91 | Numery PESEL | | | |
 | 92 | Olimpiady | | | |
