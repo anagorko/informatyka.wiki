@@ -92,7 +92,7 @@
 | 88 | Sprzedaż choinek |zr| | |
 | 89 | Punkty rekrutacyjne |zr| | |
 | 90 | Akademiki |zr| | |
-| 91 | Numery PESEL | | | |
+| 91 | Numery PESEL |zr| | |
 | 92 | Olimpiady | | | |
 | 93 | Podróże | | | |
 | 94 | Centyle | | | |
