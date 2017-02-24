@@ -112,5 +112,5 @@
 | 108 | Stacje benzynowe |ok| | | | SQL |
 | 109 | Urządzenia budowlane |ok| | | | SQL |
 | 110 | Miejscowości w Polsce |ok| | | | SQL |
-| 111 | Malware | | | | | SQL |
+| 111 | Malware |ok| | | | SQL |
 | 112 | Kod EAN | | | | | SQL |
