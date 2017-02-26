@@ -70,12 +70,12 @@
 | 66 | Trójki liczb |ds|ds| |
 | 67 | Binarny fraktal Fibonacciego |ds|ds| |
 | 68 | Napisy — anagramy |ds|ds| |
-| 69 | Geny |ds| | |
-| 70 | Zasłona |ds| | |
+| 69 | Geny |ds|ds| |
+| 70 | Zasłona |ds|ds| |
 | 71 | Funkcja | | | |
 | 72 | Podobne napisy |ds| | |
-| 73 | Statystyki tekstu |ds| | |
-| 74 | Hasła |ds| | |
+| 73 | Statystyki tekstu |ds|ds| |
+| 74 | Hasła |ds|ds| |
 | 75 | Szyfr afiniczny |ds| | |
 | 76 | Szyfr |ds| | |
 | 77 | Szyfr Vigenère’a |ds| | |
