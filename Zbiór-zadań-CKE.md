@@ -93,7 +93,7 @@
 | 89 | Punkty rekrutacyjne |zr| | |
 | 90 | Akademiki |zr| | |
 | 91 | Numery PESEL |zr| | |
-| 92 | Olimpiady | | | |
+| 92 | Olimpiady |zr| | |
 | 93 | Podróże | | | |
 | 94 | Centyle | | | |
 | 95 | Giełda Papierów Wartościowych | | | |
