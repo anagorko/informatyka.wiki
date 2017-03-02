@@ -77,7 +77,7 @@
 | 73 | Statystyki tekstu |ds|ds| |
 | 74 | Hasła |ds|ds| |
 | 75 | Szyfr afiniczny |ds|ds| |
-| 76 | Szyfr |ds| | |
+| 76 | Szyfr |ds|ds| |
 | 77 | Szyfr Vigenère’a |ds|ds| |
 | 78 | Podpis elektroniczny |ds| | |
 | 79 | Okręgi |ds| | |
