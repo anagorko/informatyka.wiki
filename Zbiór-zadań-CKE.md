@@ -5,11 +5,11 @@
 | 1 | Ciągi rekurencyjne |zr|zr| | |
 | 2 | Ułamki dwójkowe |zr|zr| |
 | 3 | Ciekawe mnożenia | |zr| |
-| 4 | Silniowy system pozycyjny | | | |
-| 5 | Sortowanie przez wstawianie na dwa sposoby | | | |
-| 6 | Od szczegółu do ogółu | | | |
-| 7 | Scalanie | | | |
-| 8 | Dwa ciągi | | | |
+| 4 | Silniowy system pozycyjny | |zr| |
+| 5 | Sortowanie przez wstawianie na dwa sposoby | |zr| |
+| 6 | Od szczegółu do ogółu | |zr| |
+| 7 | Scalanie | |zr| |
+| 8 | Dwa ciągi | |zr| |
 | 9 | Wieże z Hanoi | | | |
 | 10 | Dzielenie wielomianu | | | |
 | 11 | Odwrotna notacja polska | | | |
@@ -78,7 +78,7 @@
 | 74 | Hasła |ds|ds| |
 | 75 | Szyfr afiniczny |ds|ds| |
 | 76 | Szyfr |ds| | |
-| 77 | Szyfr Vigenère’a |ds| | |
+| 77 | Szyfr Vigenère’a |ds|ds| |
 | 78 | Podpis elektroniczny |ds| | |
 | 79 | Okręgi |ds| | |
 | 80 | Trójkąty |ds| | |
