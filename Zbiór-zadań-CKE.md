@@ -94,8 +94,8 @@
 | 90 | Akademiki |zr| | |
 | 91 | Numery PESEL |zr| | |
 | 92 | Olimpiady |zr| | |
-| 93 | Podróże |zr| | |
-| 94 | Centyle | | | |
+| 93 | Podróże |wu| | |
+| 94 | Centyle |wu| | |
 | 95 | Giełda Papierów Wartościowych | | | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
@@ -114,3 +114,7 @@
 | 110 | Miejscowości w Polsce |ok| | | | SQL |
 | 111 | Malware |ok| | | | SQL |
 | 112 | Kod EAN |zr| | | | SQL |
+
+wu - wymaga uwagi
+ds - do sprawdzenia
+zr - zrobione
