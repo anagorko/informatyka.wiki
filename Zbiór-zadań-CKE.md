@@ -94,7 +94,7 @@
 | 90 | Akademiki |zr| | |
 | 91 | Numery PESEL |zr| | |
 | 92 | Olimpiady |zr| | |
-| 93 | Podróże | | | |
+| 93 | Podróże |zr| | |
 | 94 | Centyle | | | |
 | 95 | Giełda Papierów Wartościowych | | | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
