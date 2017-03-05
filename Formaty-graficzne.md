@@ -26,5 +26,6 @@ Napisz w C++ program odczytujący / modyfikujący / tworzący / zapisujący plik
 
 ## Może się przydać
 
-[Operacja na bitach](https://github.com/anagorko/kinf/wiki/cwiczenia-operacje-na-bitach)
+[Operacja na bitach](https://github.com/anagorko/kinf/wiki/cwiczenia-operacje-na-bitach).
+
 [Operacje bitowe](http://www.algorytm.org/kurs-algorytmiki/operacje-bitowe.html)
