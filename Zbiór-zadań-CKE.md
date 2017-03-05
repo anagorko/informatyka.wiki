@@ -96,7 +96,7 @@
 | 92 | Olimpiady |zr| | |
 | 93 | Podróże |wu| | |
 | 94 | Centyle |wu| | |
-| 95 | Giełda Papierów Wartościowych | | | |
+| 95 | Giełda Papierów Wartościowych |zr| | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
 | 98 | Dziennik ocen |ds|ds| | | SQL |
