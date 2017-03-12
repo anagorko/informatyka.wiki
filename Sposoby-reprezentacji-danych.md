@@ -1,3 +1,5 @@
+# Formaty graficzne
+
 ## Kolory
 
 1. RGB, CMYK; #CE5FD8; liczba kolorów; paleta kolorów
