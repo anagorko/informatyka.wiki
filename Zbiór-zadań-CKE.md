@@ -79,9 +79,9 @@
 | 75 | Szyfr afiniczny |ds|ds| |
 | 76 | Szyfr |ds|ds| |
 | 77 | Szyfr Vigenère’a |ds|ds| |
-| 78 | Podpis elektroniczny |ds| | |
-| 79 | Okręgi |ds| | |
-| 80 | Trójkąty |ds| | |
+| 78 | Podpis elektroniczny |ds|ds| |
+| 79 | Okręgi |ds|ds| |
+| 80 | Trójkąty |ds|ds| |
 | 81 | Czworokąty |ds| | |
 | 82 | Piraci |zr| | |
 | 83 | Wilki i zające |zr| | |
