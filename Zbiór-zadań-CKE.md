@@ -82,8 +82,8 @@
 | 78 | Podpis elektroniczny |ds|ds| |
 | 79 | Okręgi |ds|ds| |
 | 80 | Trójkąty |ds|ds| |
-| 81 | Czworokąty |ds| | |
-| 82 | Piraci |zr| | |
+| 81 | Czworokąty |ds|ds| |
+| 82 | Piraci |zr|ok| |
 | 83 | Wilki i zające |zr| | |
 | 84 | LPG |zr| | |
 | 85 | Oscypki |zr| | |
@@ -94,8 +94,8 @@
 | 90 | Akademiki |zr| | |
 | 91 | Numery PESEL |zr| | |
 | 92 | Olimpiady |zr| | |
-| 93 | Podróże |wu| | |
-| 94 | Centyle |wu| | |
+| 93 | Podróże |wu| | | | |
+| 94 | Centyle |wu| | | | |
 | 95 | Giełda Papierów Wartościowych |zr| | |
 | 96 | Prognoza liczby ludności w Polsce do roku 2050 | | | |
 | 97 | Stopa bezrobocia | | | |
